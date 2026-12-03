@@ -2,6 +2,8 @@
 
 A premium, production-grade SaaS template for modern businesses to handle customer inquiries, qualify leads, and automate booking workflows through a conversational AI interface.
 
+**Live Demo:** https://ai-booking-assistant-pink.vercel.app/ (demo business: Serenity Spa & Wellness)
+
 ## 🌟 The Problem Solved
 Small-to-medium businesses (spas, salons, clinics, consultants) spend countless hours answering repetitive questions about pricing, availability, and services over the phone or email. Potential customers drop off if they don't get immediate answers, leading to lost revenue. 
 
@@ -37,7 +39,7 @@ Small-to-medium businesses (spas, salons, clinics, consultants) spend countless 
 
 ### 1. Clone & Install
 ```bash
-git clone <repository-url>
+git clone https://github.com/MPoornaChandu/ai-booking-assistant.git
 cd ai-booking-assistant
 npm install
 ```
